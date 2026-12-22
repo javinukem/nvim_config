@@ -1,16 +1,32 @@
 return {
-	{
-  'nvim-treesitter/nvim-treesitter',
-  lazy = false,
-  build = ':TSUpdate',
-  config = function()
-	  require("nvim-treesitter").setup({
-	ensure_installed = { "help", "python", "lua" }, -- parsers you want
-	auto_install = true,
-        highlight = { enable = true },  -- enable Treesitter highlighting
-        indent = { enable = true },     -- enable Treesitter indentation
-        incremental_selection = { enable = true }, -- optional
-	}) 
-  end,
-}
+  {
+    "nvim-treesitter/nvim-treesitter",
+    branch = "master",
+    build = ":TSUpdate",
+
+    config = function()
+      require("nvim-treesitter.configs").setup({
+        ensure_installed = {
+          "python",
+          "lua",
+          "vim",
+          "vimdoc",
+        },
+
+        auto_install = true,
+
+        highlight = {
+          enable = true,
+        },
+
+        indent = {
+          enable = true,
+        },
+
+        incremental_selection = {
+          enable = true,
+        },
+      })
+    end,
+  },
 }

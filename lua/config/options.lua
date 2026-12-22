@@ -3,3 +3,4 @@ vim.diagnostic.config({
     signs = true,
     underline = true,
 })
+vim.opt.statuscolumn = "  %s %l "

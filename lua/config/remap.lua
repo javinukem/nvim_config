@@ -32,6 +32,9 @@ vim.keymap.set("n", "<C-k>", "<C-w>k", { desc = "Go up window" })
 vim.keymap.set("n", "<C-l>", "<C-w>l", { desc = "Go right window" })
 
 vim.keymap.set("n", "<leader>d", vim.diagnostic.open_float, {
-        desc = "Show diagnostic",
-      })
+    desc = "Show diagnostic",
+})
 
+vim.keymap.set("n", "<leader>T", "<cmd>Themify<cr>", {
+    desc = "Theme Picker",
+})
